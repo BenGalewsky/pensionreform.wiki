@@ -1,5 +1,7 @@
 User Stories for Pension Reform
 
+1. I would like our quant team to validate the model by using cash flows
+
 11.  I would like to move the site design to follow Mehmet's idea
 
 1. I would like Jasmine tests for all of the methods in the models
@@ -7,8 +9,6 @@ User Stories for Pension Reform
 1. I would like a version of the model Madigan plan
 
 1. I would like a version of the model for Rauner plan
-
-1. I would like our quant team to validate the model by using cash flows
 
 1. I would like to be able to compare reform plans
 
