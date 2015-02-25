@@ -18,6 +18,9 @@ User Stories for Pension Reform
 
 1. I would like to be able to compare reform plans
 
+1. I would like a document outlining all of our sources and references
+
+
 -------------------------------
 1. I would like to be able to create my own reform plan
 
